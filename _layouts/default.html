@@ -1,10 +1,16 @@
-<!doctype html>
+{% assign seo_title = page.title %}{% assign seo_desc = page.description %}
+{% case page.path %}
+{% when 'articles/radd-almutallaqa-bissulh.md' %}{% assign seo_title = 'كيف أرجع زوجتي بعد الطلاق؟ رد المطلقة بالصلح والرقية الشرعية' %}{% assign seo_desc = 'زوجتي ترفض الرجوع، كيف أقنع زوجتي بالعودة بعد الطلاق؟ خطوات الصلح ورد المطلقة بالمعروف والرقية الشرعية دون سحر أو وعود مضمونة.' %}
+{% when 'articles/jalb-alhabib-bidduaa.md' %}{% assign seo_title = 'كيف أجلب حبيبي بالدعاء؟ جلب الحبيب بالمودة الحلال دون سحر' %}{% assign seo_desc = 'حبيبي تركني ماذا أفعل؟ دعاء رجوع الحبيب وكيف أجعل زوجي يحبني ويهتم بي بالمودة الحلال، وما يجوز وما لا يجوز في استمالة القلوب.' %}
+{% when 'articles/taatil-azzawaj.md' %}{% assign seo_title = 'لماذا يتأخر زواجي؟ تعطيل الزواج أسبابه وعلاجه بالرقية الشرعية' %}{% assign seo_desc = 'كلما تقدم لي خاطب يرفض، أشعر بنفور من الزواج، ما علامات تعطيل الزواج؟ الفرق بين الأسباب النفسية والاجتماعية والروحية وطريق العلاج الشرعي.' %}
+{% when 'articles/sihr-attafriq.md' %}{% assign seo_title = 'كيف أعرف أن بيني وبين زوجي سحر تفريق؟ العلامات والعلاج بالرقية' %}{% assign seo_desc = 'كره مفاجئ بين الزوجين وشجار دائم بلا سبب وضيق في البيت: علامات سحر التفريق المحتملة وكيف يُواجَه بالرقية الشرعية والصلح.' %}
+{% endcase %}<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title }} | دار النور الروحانية</title>
-<meta name="description" content="{{ page.description | default: 'دار النور الروحانية: الرقية الشرعية والصلح الأسري ورد المطلقة وجلب المودة الحلال وتعطيل الزواج وسحر التفريق، بلا سحر ولا وعود مضمونة.' }}">
+<title>{{ seo_title }} | دار النور الروحانية</title>
+<meta name="description" content="{{ seo_desc | default: 'دار النور الروحانية: الرقية الشرعية والصلح الأسري ورد المطلقة وجلب المودة الحلال وتعطيل الزواج وسحر التفريق، بلا سحر ولا وعود مضمونة.' }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -16,7 +22,7 @@ a{color:#0d6b4f;text-decoration:none}a:hover{text-decoration:underline}
 .mark{width:46px;height:46px;border:2px solid #d8b45a;border-radius:50%;display:grid;place-items:center;color:#f4d98a;font-family:Amiri,serif;font-size:1.55rem;background:#0b3d2e}
 .links{display:flex;gap:16px;flex-wrap:wrap;font-size:.98rem}.links a{color:#e9f4ee}.links a:hover{color:#f4d98a;text-decoration:none}
 .hero{background:radial-gradient(circle at 20% 10%,rgba(216,180,90,.35),transparent 34%),linear-gradient(135deg,#062f24,#0d6b4f);color:#fff;text-align:center;padding:68px 20px 58px}
-.hero .kicker{color:#f4d98a;font-weight:700;letter-spacing:.02em}.hero h1{font-family:Amiri,serif;font-size:clamp(2.1rem,5vw,3.7rem);line-height:1.45;margin:8px auto 14px;max-width:920px}.hero p{max-width:820px;margin:auto;color:#e7f2ec;font-size:1.13rem}
+.hero .kicker{color:#f4d98a;font-weight:700}.hero h1{font-family:Amiri,serif;font-size:clamp(2.1rem,5vw,3.7rem);line-height:1.45;margin:8px auto 14px;max-width:920px}.hero p{max-width:820px;margin:auto;color:#e7f2ec;font-size:1.13rem}
 .actions{margin-top:26px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:11px 24px;border-radius:999px;font-weight:800}.btn-gold{background:#d8b45a;color:#173529}.btn-gold:hover{background:#e8c873;text-decoration:none}.btn-ghost{border:1.5px solid #cfe5da;color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
 .wrap{max-width:1040px;margin:auto;padding:38px 20px 70px}
 .intro,.article{background:#fff;border:1px solid #e8ddc4;border-radius:24px;box-shadow:0 16px 45px rgba(45,64,54,.10);padding:clamp(24px,5vw,52px)}
@@ -27,6 +33,7 @@ blockquote{margin:26px 0;background:#f3ead2;border-right:6px solid #d8b45a;borde
 .card{background:#fff;border:1px solid #e8ddc4;border-radius:22px;padding:26px;box-shadow:0 12px 34px rgba(45,64,54,.09);transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(45,64,54,.14)}
 .card .tag{display:inline-block;background:#e8f3ee;color:#0d6b4f;border-radius:999px;padding:2px 12px;font-size:.88rem;font-weight:800}.card h2{font-family:Amiri,serif;font-size:1.55rem;line-height:1.65;margin:12px 0 8px}.card h2 a{color:#083f30}.card p{color:#52645b}.more{font-weight:800}
 .notice{margin-top:30px;background:#083f30;color:#eef7f2;border-radius:22px;padding:28px;text-align:center}.notice strong{color:#f4d98a}
+.related{margin-top:34px}.related h2{font-family:Amiri,serif;color:#083f30;text-align:center;font-size:2rem}
 footer{background:#062f24;color:#cfe5da;text-align:center;padding:34px 20px}footer a{color:#f4d98a}
 .wa{position:fixed;left:18px;bottom:18px;z-index:20;background:#22c15e;color:#fff;border-radius:999px;padding:13px 22px;font-weight:800;box-shadow:0 12px 32px rgba(0,0,0,.25)}.wa:hover{background:#1da851;text-decoration:none}
 @media(max-width:640px){.links{display:none}.hero{padding-top:46px}.wa{left:12px;bottom:12px;padding:11px 18px}}
@@ -35,21 +42,23 @@ footer{background:#062f24;color:#cfe5da;text-align:center;padding:34px 20px}foot
 <body>
 <header class="topbar"><nav class="nav">
 <a class="brand" href="{{ '/' | relative_url }}"><span class="mark">ن</span><span>دار النور الروحانية</span></a>
-<div class="links">
-<a href="{{ '/' | relative_url }}">الرئيسية</a>
-<a href="{{ '/articles/radd-almutallaqa-bissulh.html' | relative_url }}">رد المطلقة</a>
-<a href="{{ '/articles/jalb-alhabib-bidduaa.html' | relative_url }}">جلب الحبيب</a>
-<a href="{{ '/articles/taatil-azzawaj.html' | relative_url }}">تعطيل الزواج</a>
-<a href="{{ '/articles/sihr-attafriq.html' | relative_url }}">سحر التفريق</a>
-<a href="https://daralnoor-rouhania.blogspot.com/">المدونة</a>
-</div></nav></header>
+<div class="links"><a href="{{ '/' | relative_url }}">الرئيسية</a><a href="{{ '/articles/radd-almutallaqa-bissulh.html' | relative_url }}">رد المطلقة</a><a href="{{ '/articles/jalb-alhabib-bidduaa.html' | relative_url }}">جلب الحبيب</a><a href="{{ '/articles/taatil-azzawaj.html' | relative_url }}">تعطيل الزواج</a><a href="{{ '/articles/sihr-attafriq.html' | relative_url }}">سحر التفريق</a><a href="https://daralnoor-rouhania.blogspot.com/">المدونة</a></div>
+</nav></header>
 <section class="hero">
 <div class="kicker">الشيخ الروحاني أبو فايز · رقية شرعية وصلح أسري</div>
-<h1>{{ page.title }}</h1>
-<p>{{ page.description | default: 'منهج شرعي واضح: لا سحر، ولا شعوذة، ولا وعود مضمونة. دعاء ورقية شرعية وصلح بالمعروف وأخذ بالأسباب الواقعية.' }}</p>
+<h1>{{ seo_title }}</h1>
+<p>{{ seo_desc | default: 'منهج شرعي واضح: لا سحر، ولا شعوذة، ولا وعود مضمونة. دعاء ورقية شرعية وصلح بالمعروف وأخذ بالأسباب الواقعية.' }}</p>
 <div class="actions"><a class="btn btn-gold" href="https://wa.me/212640276750">تواصل واتساب +212640276750</a><a class="btn btn-ghost" href="https://daralnoor-rouhania.blogspot.com/">زيارة المدونة</a></div>
 </section>
-<main class="wrap">{{ content }}</main>
+<main class="wrap">
+{% if page.path contains 'articles/' %}<article class="article">{{ content }}</article>
+<section class="related"><h2>أسئلة مترابطة يبحث عنها الناس</h2><div class="grid">
+<article class="card"><span class="tag">رد المطلقة</span><h2><a href="{{ '/articles/radd-almutallaqa-bissulh.html' | relative_url }}">كيف أرجع زوجتي بعد الطلاق؟</a></h2><p>زوجتي ترفض الرجوع، كيف أقنعها بالعودة؟</p></article>
+<article class="card"><span class="tag">جلب الحبيب</span><h2><a href="{{ '/articles/jalb-alhabib-bidduaa.html' | relative_url }}">كيف أجلب حبيبي بالدعاء؟</a></h2><p>حبيبي تركني ماذا أفعل؟ دعاء رجوع الحبيب بالمودة الحلال.</p></article>
+<article class="card"><span class="tag">تعطيل الزواج</span><h2><a href="{{ '/articles/taatil-azzawaj.html' | relative_url }}">لماذا يتأخر زواجي؟</a></h2><p>كلما تقدم لي خاطب يرفض، فما علامات تعطيل الزواج؟</p></article>
+<article class="card"><span class="tag">سحر التفريق</span><h2><a href="{{ '/articles/sihr-attafriq.html' | relative_url }}">كيف أعرف سحر التفريق بين الزوجين؟</a></h2><p>كره مفاجئ وشجار دائم بلا سبب واضح.</p></article>
+</div></section>{% else %}{{ content }}{% endif %}
+</main>
 <footer><strong>دار النور الروحانية — الشيخ أبو فايز</strong><br>واتساب: <a href="https://wa.me/212640276750">+212640276750</a> · المدونة: <a href="https://daralnoor-rouhania.blogspot.com/">daralnoor-rouhania.blogspot.com</a><br>لا نتيجة مضمونة؛ الشفاء والتوفيق بيد الله وحده.</footer>
 <a class="wa" href="https://wa.me/212640276750">💬 واتساب</a>
 </body></html>
