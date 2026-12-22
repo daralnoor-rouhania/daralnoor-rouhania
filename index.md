@@ -1,0 +1,37 @@
+---
+layout: default
+title: "دار النور الروحانية | الرقية الشرعية والصلح الأسري ورد المطلقة وجلب المودة الحلال"
+description: "كيف أرجع زوجتي بعد الطلاق؟ كيف أجلب حبيبي بالدعاء؟ لماذا يتأخر زواجي؟ كيف أعرف سحر التفريق؟ مقالات دار النور الروحانية بالرقية الشرعية والصلح، بلا سحر ولا وعود مضمونة."
+---
+
+<section class="intro">
+<h2 style="font-family:Amiri,serif;color:#083f30;font-size:2rem;margin-top:0">أهلًا بكم في دار النور الروحانية</h2>
+<p>نجيب هنا عن الأسئلة التي يكتبها الناس في جوجل عند الخلاف الزوجي وتأخر الزواج والنفور المفاجئ، بمنهج شرعي واضح: <strong>رقية شرعية، دعاء، صلح بالمعروف، وأخذ بالأسباب الواقعية</strong> — دون سحر أو شعوذة أو وعود مضمونة.</p>
+</section>
+
+<div class="grid">
+<article class="card"><span class="tag">رد المطلقة · الصلح الأسري</span>
+<h2><a href="{{ '/articles/radd-almutallaqa-bissulh.html' | relative_url }}">كيف أرجع زوجتي بعد الطلاق؟ رد المطلقة بالصلح والرقية الشرعية</a></h2>
+<p>زوجتي ترفض الرجوع، كيف أقنع زوجتي بالعودة بعد الطلاق، دعاء رد الزوجة لزوجها، وخطوات الصلح دون ضغط أو سحر.</p>
+<a class="more" href="{{ '/articles/radd-almutallaqa-bissulh.html' | relative_url }}">اقرأ المقال ←</a></article>
+
+<article class="card"><span class="tag">جلب الحبيب · المودة الحلال</span>
+<h2><a href="{{ '/articles/jalb-alhabib-bidduaa.html' | relative_url }}">كيف أجلب حبيبي بالدعاء؟ جلب الحبيب بالمودة الحلال دون سحر</a></h2>
+<p>حبيبي تركني ماذا أفعل، دعاء رجوع الحبيب، كيف أجعل زوجي يحبني ويهتم بي، وما يجوز وما لا يجوز في استمالة القلوب.</p>
+<a class="more" href="{{ '/articles/jalb-alhabib-bidduaa.html' | relative_url }}">اقرأ المقال ←</a></article>
+
+<article class="card"><span class="tag">تعطيل الزواج · تأخر الزواج</span>
+<h2><a href="{{ '/articles/taatil-azzawaj.html' | relative_url }}">لماذا يتأخر زواجي؟ تعطيل الزواج أسبابه وعلاجه بالرقية الشرعية</a></h2>
+<p>كلما تقدم لي خاطب يرفض، أشعر بنفور من الزواج، علامات تعطيل الزواج، والفرق بين الأسباب النفسية والاجتماعية والروحية.</p>
+<a class="more" href="{{ '/articles/taatil-azzawaj.html' | relative_url }}">اقرأ المقال ←</a></article>
+
+<article class="card"><span class="tag">سحر التفريق · النفور الزوجي</span>
+<h2><a href="{{ '/articles/sihr-attafriq.html' | relative_url }}">كيف أعرف أن بيني وبين زوجي سحر تفريق؟ العلامات والعلاج بالرقية</a></h2>
+<p>كره مفاجئ بين الزوجين، شجار دائم بلا سبب، ضيق في البيت، وعلامات سحر التفريق المحتملة وطريق مواجهته شرعيًا.</p>
+<a class="more" href="{{ '/articles/sihr-attafriq.html' | relative_url }}">اقرأ المقال ←</a></article>
+</div>
+
+<section class="notice">
+<p><strong>تنبيه منهجنا:</strong> لا نطلب صورة ولا اسم أم ولا أثرًا شخصيًا، ولا نَعِد بنتيجة أو توقيت. الاستشارة توجيهية، والشفاء والتوفيق بيد الله وحده.</p>
+<p><a class="btn btn-gold" href="https://wa.me/212640276750">واتساب +212640276750</a> <a class="btn btn-ghost" href="https://daralnoor-rouhania.blogspot.com/">المدونة الرسمية</a></p>
+</section>
