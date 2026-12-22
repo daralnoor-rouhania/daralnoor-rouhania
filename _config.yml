@@ -1,0 +1,13 @@
+title: دار النور الروحانية
+description: الرقية الشرعية والصلح الأسري ورد المطلقة وجلب المودة الحلال وتعطيل الزواج وسحر التفريق، بلا سحر ولا وعود مضمونة.
+lang: ar
+baseurl: "/daralnoor-rouhania"
+url: "https://daralnoor-rouhania.github.io"
+markdown: kramdown
+defaults:
+  - scope:
+      path: "articles"
+    values:
+      layout: "default"
+exclude:
+  - README.md
