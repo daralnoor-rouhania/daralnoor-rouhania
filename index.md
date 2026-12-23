@@ -29,7 +29,7 @@ description: "كيف أرجع زوجتي بعد الطلاق؟ كيف أجلب �
 <h2><a href="{{ '/articles/sihr-attafriq.html' | relative_url }}">كيف أعرف أن بيني وبين زوجي سحر تفريق؟ العلامات والعلاج بالرقية</a></h2>
 <p>كره مفاجئ بين الزوجين، شجار دائم بلا سبب، ضيق في البيت، وعلامات سحر التفريق المحتملة وطريق مواجهته شرعيًا.</p>
 <a class="more" href="{{ '/articles/sihr-attafriq.html' | relative_url }}">اقرأ المقال ←</a></article>
-</div>
+<article class="card"><span class="tag">شيخ روحاني · الإمارات عن بعد</span><h2><a href="{{ '/articles/shaykh-rouhani-uae.html' | relative_url }}">شيخ روحاني في الإمارات عن بعد | دار النور الروحانية</a></h2><p>توجيه بالرقية الشرعية والأذكار والدعاء لمن يبحث عن شيخ روحاني في الإمارات عن بعد، مع احترام الخصوصية ومراجعة المختصين عند الحاجة.</p><a class="more" href="{{ '/articles/shaykh-rouhani-uae.html' | relative_url }}">اقرأ المقال ←</a></article></div>
 
 <section class="notice">
 <p><strong>تنبيه منهجنا:</strong> لا نطلب صورة ولا اسم أم ولا أثرًا شخصيًا، ولا نَعِد بنتيجة أو توقيت. الاستشارة توجيهية، والشفاء والتوفيق بيد الله وحده.</p>
