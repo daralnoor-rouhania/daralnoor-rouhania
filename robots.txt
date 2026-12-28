@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daralnoor-rouhania.github.io/daralnoor-rouhania/sitemap.xml
