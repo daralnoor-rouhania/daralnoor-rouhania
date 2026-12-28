@@ -1,0 +1,31 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>دار النور الروحانية | شيخ روحاني</title><meta name="description" content="شيخ روحاني، فك السحر، رد المطلقة، جلب الحبيب للزواج، تسهيل الزواج، خواتم روحانية، تنزيل الأموال، كشف روحاني مجاني عن بُعد."><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#14050a"><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Tahoma,Arial;background:#14050a;color:#f5e9d0}header{padding:28px 18px;text-align:center;background:radial-gradient(circle at 50% 0,#5c1025,#14050a 70%);border-bottom:2px solid #d4af37}h1{margin:6px;color:#ffd700;font-size:34px}.sub{color:#e8cfa0}main{max-width:900px;margin:auto;padding:16px}input{width:100%;padding:14px;border-radius:14px;border:1px solid #d4af37;background:#241018;color:#fff;font-size:17px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}.card{background:linear-gradient(160deg,#2b0f1c,#1a0a12);border:1px solid #8a6d1f;border-radius:18px;padding:18px;box-shadow:0 8px 24px #0008}.card h2{color:#ffd700;margin:0 0 8px;font-size:22px}.card p{line-height:1.9;color:#f0dfbd}button,.btn{display:inline-block;margin:6px 4px;padding:11px 16px;border-radius:12px;border:0;background:#800020;color:#fff;text-decoration:none;font-weight:700;cursor:pointer}.gold{background:#d4af37;color:#14050a}.wa{position:fixed;bottom:18px;left:18px;background:#25d366;color:#fff;padding:15px 20px;border-radius:16px;font-weight:800;text-decoration:none;box-shadow:0 8px 24px #000a;z-index:9}section{margin-top:26px}footer{text-align:center;padding:28px;color:#cbb27a;line-height:2}a{color:#ffd700}
+</style></head><body>
+<header style="padding:0"><img src="header.jpg" alt="دار النور الروحانية" style="width:100%;display:block"><h1 class="sr" style="position:absolute;left:-9999px">دار النور الروحانية</h1></header>
+<main>
+<input id="q" placeholder="ابحث: فك السحر، رد المطلقة، جلب الحبيب، تسهيل الزواج...">
+<div class="grid" id="cards"></div>
+<section class="card"><h2>كشف روحاني مجاني عن بُعد للتواصل</h2><p>اكتب مشكلتك باختصار وبسرية تامة، وسيتم توجيهك للخطوة الصحيحة: فك السحر، سحر التفريق، سحر التعطيل، سحر الربط، المس العاشق، رد المطلقة، جلب الحبيب للزواج، تسهيل الزواج، الخواتم الروحانية، تنزيل الأموال وجلب الرزق.</p><a class="btn" style="background:#25d366" href="https://wa.me/212640276750">التواصل مع الشيخ مباشر واتساب</a></section>
+<section class="card"><h2>روابط دار النور</h2><p><a href="https://daralnoor-rouhania.blogspot.com/">المدونة</a> · <a href="https://daralnoorrouhania.wordpress.com/">WordPress</a> · <a href="https://daralnoor-rouhania.ahlamontada.com/">المنتدى</a> · <a href="https://soundcloud.com/daralnoor-rouhania">SoundCloud</a></p></section>
+<section class="card"><h2>المحفوظة</h2><div id="saved">لا شيء محفوظ بعد.</div></section>
+</main>
+<a class="wa" href="https://wa.me/212640276750">واتساب +212640276750</a>
+<footer>دار النور الروحانية — الشيخ الروحاني أبو فايز<br>+212640276750</footer>
+<script>
+const data=[
+["فك السحر","علامات سحر التفريق والتعطيل والربط، وخطوات الكشف والعلاج بالرقية الشرعية."],
+["رد المطلقة","رد المطلقة وعودة الحبيب بعد الطلاق والهجر، بسرية ودون إلحاح."],
+["جلب الحبيب للزواج","عمل جلب الحبيب للزواج والمحبة بين الزوجين وعلاج النفور المفاجئ."],
+["تسهيل الزواج","تسهيل الزواج وفك سحر التعطيل وتأخر الزواج رغم كثرة الخطاب."],
+["الخواتم الروحانية","الخواتم الروحانية المجربة والأحجار وكيف تختار خاتمًا يناسبك دون أن تُخدع."],
+["تنزيل الأموال","تنزيل الأموال بالقرآن وجلب الرزق وفك تعطيل الرزق."],
+["علاج المس العاشق بسرعة","أعراض المس العاشق والجن العاشق والفرق بينه وبين الوسواس."],
+["شيخ روحاني في السعودية والكويت والإمارات","استشارة روحانية عن بُعد بسرية للسعودية والكويت والإمارات والخليج وأوروبا."]];
+const cards=document.getElementById('cards'),savedEl=document.getElementById('saved');
+let saved=JSON.parse(localStorage.getItem('darSaved')||'[]');
+function renderSaved(){savedEl.textContent=saved.length?saved.join('، '):'لا شيء محفوظ بعد.'}
+function render(f=''){cards.innerHTML=data.filter(d=>(d[0]+d[1]).includes(f)).map(d=>`<article class="card"><h2>${d[0]}</h2><p>${d[1]}</p><a class="btn" href="https://wa.me/212640276750?text=${encodeURIComponent('أريد كشفًا روحانيًا مجانيًا عن بُعد: '+d[0])}">كشف مجاني واتساب</a><button class="gold" onclick="saveItem('${d[0]}')">حفظ</button></article>`).join('')||'<p>لا نتائج.</p>'}
+function saveItem(t){if(!saved.includes(t))saved.push(t);localStorage.setItem('darSaved',JSON.stringify(saved));renderSaved()}
+document.getElementById('q').oninput=e=>render(e.target.value.trim());render();renderSaved();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>
